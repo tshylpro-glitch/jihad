@@ -1,0 +1,11 @@
+{
+  "name": "مراقب المخزون الذكي",
+  "description": "تطبيق Android احترافي لإدارة المخزون والباركود بالسوبرماركت والمخازن مع فحص الصلاحية والتنبيهات الصوتية",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
